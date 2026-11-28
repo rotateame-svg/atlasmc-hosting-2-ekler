@@ -1,0 +1,35 @@
+name: AtlasMC
+version: 1.0.0
+main: net.atlasmc.AtlasMC
+api-version: '1.20'
+author: AtlasMC
+softdepend: [LuckPerms]
+
+commands:
+  home:
+    description: Ev menüsünü açar veya belirtilen eve ışınlar.
+    usage: /home [isim]
+    aliases: [ev, evlerim]
+  sethome:
+    description: Bulunduğun konuma ev kaydeder.
+    usage: /sethome [isim]
+    aliases: [evkur]
+  delhome:
+    description: Kayıtlı bir evi siler.
+    usage: /delhome <isim>
+    aliases: [evsil]
+  depo:
+    description: Kişisel deponu açar.
+    usage: /depo [oyuncu]
+    aliases: [depom, storage]
+
+permissions:
+  atlasmc.homes.2:
+    description: Varsayılan ev limiti
+    default: true
+  atlasmc.depo.8:
+    description: Varsayılan depo slotu
+    default: true
+  atlasmc.depo.full:
+    description: Tüm depo slotlarını (54) açar
+    default: op

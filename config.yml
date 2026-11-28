@@ -1,0 +1,12 @@
+home:
+  default-limit: 2
+
+depo:
+  default-slots: 8
+  groups:
+    vip: 15
+    vipplus: 25
+    mvip: 40
+    mvipplus: 54
+    kurucu: 54
+    yonetici: 54
