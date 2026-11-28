@@ -1,0 +1,21 @@
+# AtlasMC Ana Yapılandırma Dosyası (main.yml)
+
+plugin:
+  prefix: "&8[&bAtlasMC&8]&r "
+  debug: false
+
+home:
+  default-limit: 2
+  teleport-delay-seconds: 3
+  data-file: "smp.yml"
+
+depo:
+  default-slots: 8
+  storage-folder: "depo"
+  groups:
+    vip: 15
+    vipplus: 25
+    mvip: 40
+    mvipplus: 54
+    kurucu: 54
+    yonetici: 54
