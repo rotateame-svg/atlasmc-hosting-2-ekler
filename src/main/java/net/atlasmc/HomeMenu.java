@@ -32,9 +32,9 @@ import java.util.TreeMap;
 import static net.atlasmc.AtlasMC.color;
 
 /**
- * /home yazınca ev menüsü açılır: evlerin listelenir, sol tık ışınlar, Shift+Sağ tık siler,
- * boş slota tıklayınca bulunduğun yere ev kurar. "/home <isim>" eskisi gibi doğrudan ışınlar.
- * Evlerin verisi ve kuralları TeleportManager'dadır; bu sınıf sadece menüdür.
+- /home yazınca ev menüsü açılır: evlerin listelenir, sol tık ışınlar, Shift+Sağ tık siler,
+- boş slota tıklayınca bulunduğun yere ev kurar. "/home <isim>" eskisi gibi doğrudan ışınlar.
+- Evlerin verisi ve kuralları TeleportManager'dadır; bu sınıf sadece menüdür.
  */
 public class HomeMenu implements CommandExecutor, Listener {
 

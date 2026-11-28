@@ -40,11 +40,11 @@ import java.util.UUID;
 import static net.atlasmc.AtlasMC.color;
 
 /**
- * /depo : Kişisel depo. Slot sayısı rütbeye göre:
- *   varsayılan 8, VIP 15, VIP+ 25, MVIP 40, MVIP+ / Kurucu / Yönetici tam (54).
- * Slot yetkisi: (1) LuckPerms izni "atlasmc.depo.<sayı>" / "atlasmc.depo.full",
- *               (2) config'teki depo.groups listesi (LuckPerms grup üyeliği), (3) operatörler tam.
- * Kilitli slotlar kırmızı camla gösterilir. Eşyalar oyuncu başına ayrı dosyada saklanır.
+- /depo : Kişisel depo. Slot sayısı rütbeye göre:
+-   varsayılan 8, VIP 15, VIP+ 25, MVIP 40, MVIP+ / Kurucu / Yönetici tam (54).
+- Slot yetkisi: (1) LuckPerms izni "atlasmc.depo.<sayı>" / "atlasmc.depo.full",
+-               (2) config'teki depo.groups listesi (LuckPerms grup üyeliği), (3) operatörler tam.
+- Kilitli slotlar kırmızı camla gösterilir. Eşyalar oyuncu başına ayrı dosyada saklanır.
  */
 public class DepoManager implements CommandExecutor, Listener {
 
@@ -71,8 +71,8 @@ public class DepoManager implements CommandExecutor, Listener {
     }
 
     /**
-     * Olayları ve /depo komutunu kaydeder. plugin.yml'de "depo" komutu yoksa komutu kendisi oluşturur,
-     * yani plugin.yml'e dokunmak gerekmez. Extras.enable() içinden bir kez çağrılır.
+- Olayları ve /depo komutunu kaydeder. plugin.yml'de "depo" komutu yoksa komutu kendisi oluşturur,
+- yani plugin.yml'e dokunmak gerekmez. Extras.enable() içinden bir kez çağrılır.
      */
     public void hook() {
         plugin.getServer().getPluginManager().registerEvents(this, plugin);
