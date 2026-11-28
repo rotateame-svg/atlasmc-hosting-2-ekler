@@ -1,21 +1,31 @@
-# AtlasMC Ana Yapılandırma Dosyası (main.yml)
+name: Build AtlasMC
 
-plugin:
-  prefix: "&8[&bAtlasMC&8]&r "
-  debug: false
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
 
-home:
-  default-limit: 2
-  teleport-delay-seconds: 3
-  data-file: "smp.yml"
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-depo:
-  default-slots: 8
-  storage-folder: "depo"
-  groups:
-    vip: 15
-    vipplus: 25
-    mvip: 40
-    mvipplus: 54
-    kurucu: 54
-    yonetici: 54
+    steps:
+      - name: Depoyu Klonla
+        uses: actions/checkout@v4
+
+      - name: Java 17 Kurulumu
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: 'maven'
+
+      - name: Maven ile Derle
+        run: mvn clean package
+
+      - name: JAR Dosyasını Yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: AtlasMC-JAR
+          path: target/*.jar
